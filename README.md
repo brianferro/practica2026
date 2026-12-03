@@ -189,9 +189,9 @@ Clonar el repositorio de GitHub y acceder a la carpeta del proyecto:
 ```
 git clone https://github.com/brianferro/practica2026.git
 
-cd teclabpracticasDS
+cd practica2026
 ```
-La URL definitiva del repositorio se añadirá una vez que el proyecto sea publicado en GitHub.
+
 
 **2. Crear un entorno virtual**
 
