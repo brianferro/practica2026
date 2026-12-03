@@ -187,7 +187,7 @@ Para reproducir el proyecto en otro equipo, se recomienda seguir los siguientes 
 
 Clonar el repositorio de GitHub y acceder a la carpeta del proyecto:
 ```
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/brianferro/practica2026.git
 
 cd teclabpracticasDS
 ```
